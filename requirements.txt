@@ -1,0 +1,5 @@
+streamlit==1.46.0
+opencv-python-headless
+mediapipe==1.0.1
+torch==2.7.1
+numpy

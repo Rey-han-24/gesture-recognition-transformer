@@ -1,0 +1,19 @@
+{
+  "model_type": "LandmarkTransformer",
+  "input_dim": 1662,
+  "d_model": 64,
+  "num_heads": 4,
+  "num_layers": 2,
+  "d_ff": 128,
+  "max_seq_len": 50,
+  "num_classes": 5,
+  "classes": [
+    "goodbye",
+    "hello",
+    "me",
+    "thanks",
+    "you"
+  ],
+  "num_frames": 40,
+  "accuracy": 100.0
+}
